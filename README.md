@@ -8,3 +8,4 @@
 2. Name: Chaitanya Sharma
 3. College: Your College Name
 Thanks for visiting!
+Contact: Chattysharma on GitHub
