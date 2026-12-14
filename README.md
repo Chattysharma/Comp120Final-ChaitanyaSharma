@@ -6,4 +6,5 @@
 ## Project Details
 1. Project: Finals
 2. Name: Chaitanya Sharma
-3. College: YOUR_COLLEGE
+3. College: Your College Name
+Thanks for visiting!
